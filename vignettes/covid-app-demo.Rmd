@@ -1,0 +1,25 @@
+---
+title: "COVID Shiny App Demo"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{COVID Shiny App Demo}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+## Introduction
+
+This vignette demonstrates how to use the `isoYangApp` package to explore U.S. COVID-19 trends using New York Times public data and launch the Shiny dashboard.
+
+The package allows users to:
+
+- Load pre-processed COVID-19 case and death data
+- Visualize trends with an interactive Shiny web app
+- Filter by U.S. state and metric (cases or deaths)
+
+## Load Data
+
+```r
+library(isoYangApp)
+data(processed)
+head(processed)

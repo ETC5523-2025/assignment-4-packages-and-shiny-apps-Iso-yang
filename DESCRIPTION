@@ -1,0 +1,21 @@
+Package: isoYangApp
+Title: A Package for Analyzing Data and Running Shiny Apps (Placeholder)
+Version: 0.0.0.9000
+Authors@R: 
+    person("Iso", "Yang", , "iso.yang@example.com", role = c("aut", "cre"))
+Description: This package contains custom functions designed for the ETC5523 course, 
+    focusing on data preparation, visualization, and includes a set of tools 
+    for deploying and managing associated Shiny applications.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
+LazyData: true
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+Imports: 
+    shiny
